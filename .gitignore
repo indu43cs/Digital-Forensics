@@ -1,0 +1,9 @@
+*.E01
+*.dd
+*.img
+*.vhd
+ModuleOutput/
+keywordsearch/
+index/
+Data/
+Df disc analysis/
